@@ -114,20 +114,12 @@ resource "aws_cloudfront_distribution" "main" {
     origin_id                = "SiteS3Origin"
     domain_name              = aws_s3_bucket.site.bucket_regional_domain_name
     origin_access_control_id = aws_cloudfront_origin_access_control.site.id
-
-    s3_origin_config {
-      origin_access_identity = ""
-    }
   }
 
   origin {
     origin_id                = "ContentS3Origin"
     domain_name              = aws_s3_bucket.content.bucket_regional_domain_name
     origin_access_control_id = aws_cloudfront_origin_access_control.content.id
-
-    s3_origin_config {
-      origin_access_identity = ""
-    }
   }
 
   origin {
