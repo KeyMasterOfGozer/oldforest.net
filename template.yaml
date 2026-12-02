@@ -4,7 +4,7 @@ Description: oldforest.net serverless blog
 
 Globals:
   Function:
-    Runtime: nodejs20.x
+    Runtime: nodejs24.x
     Timeout: 10
     MemorySize: 256
     Environment:

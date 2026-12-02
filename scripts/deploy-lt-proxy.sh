@@ -6,7 +6,7 @@ set -euo pipefail
 FUNCTION_NAME="oldforest-lt-proxy"
 REGION="us-east-1"
 ROLE_NAME="oldforest-lt-proxy"
-RUNTIME="nodejs20.x"
+RUNTIME="nodejs24.x"
 HANDLER="index.handler"
 TIMEOUT=30
 MEMORY=256

@@ -135,7 +135,7 @@ data "archive_file" "admin_users" {
 
 # ── Shared Lambda settings ────────────────────────────────────────────────────
 locals {
-  lambda_runtime = "nodejs20.x"
+  lambda_runtime = "nodejs24.x"
   lambda_handler = "index.handler"
   lambda_timeout = 10
   lambda_memory  = 256
